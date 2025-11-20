@@ -1,0 +1,390 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                    🎨 COLOR & DESIGN SYSTEM REFERENCE                      ║
+║                                                                              ║
+║                 Copy-Paste Hex Codes & Configuration Values                 ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 PRIMARY COLORS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CYAN (Main Brand Color):
+  Light:   #33e0ff    ← Highlights, accents
+  Normal:  #00d4ff    ← Main interactive elements
+  Dark:    #0099cc    ← Hover states, darker backgrounds
+
+MAGENTA (Secondary Accent):
+  #ff00ff             ← Special highlights, secondary actions
+
+LIME (Success/Active):
+  #00ff88             ← Success states, verified badges, active indicators
+
+ORANGE (Warning):
+  #ffaa00             ← Warnings, pending states, attention needed
+
+HOT PINK (Error):
+  #ff0055             ← Errors, destructive actions, alerts
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🌙 BACKGROUND COLORS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+DARK THEME BACKGROUNDS:
+  Primary:   #0f1419    ← Main page background (darkest)
+  Secondary: #1a1f26    ← Cards, sections (medium dark)
+  Tertiary:  #252d36    ← Deeper UI elements
+  Surface:   #181e27    ← Hover states, overlays
+
+TEXT COLORS:
+  Primary:   #ffffff    ← Main text (white)
+  Secondary: #a0a8b8    ← Labels, hints, secondary text
+  Tertiary:  #6a7280    ← Disabled, very subtle text
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎨 GRADIENT DEFINITIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PRIMARY GRADIENT (Cyan → Dark Cyan):
+  linear-gradient(135deg, #00d4ff 0%, #0099cc 100%)
+
+SECONDARY GRADIENT (Magenta → Cyan):
+  linear-gradient(135deg, #ff00ff 0%, #00d4ff 100%)
+
+WARM GRADIENT (Orange → Red):
+  linear-gradient(135deg, #ffaa00 0%, #ff6b00 100%)
+
+COOL GRADIENT (Cyan only):
+  linear-gradient(135deg, #00d4ff 0%, #0099cc 100%)
+
+USAGE: Apply to buttons, stat cards, headers, or any element needing visual impact
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📏 SPACING SCALE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+--space-xs:   4px    ← Tight spacing, icon gaps
+--space-sm:   8px    ← Small gaps, padding
+--space-md:   16px   ← Standard spacing
+--space-lg:   24px   ← Large sections
+--space-xl:   32px   ← Major sections
+--space-2xl:  48px   ← Page sections
+
+EXAMPLE USAGE:
+  padding: var(--space-md);        /* 16px */
+  margin-bottom: var(--space-lg);  /* 24px */
+  gap: var(--space-sm);            /* 8px */
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎭 BORDER RADIUS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+--radius-sm:   6px    ← Input fields, small elements
+--radius-md:   12px   ← Standard buttons, badges
+--radius-lg:   16px   ← Cards, containers
+--radius-xl:   20px   ← Hero elements, large cards
+
+CIRCULAR: 9999px (use --radius-full)
+
+EXAMPLE USAGE:
+  border-radius: var(--radius-md);  /* 12px for buttons */
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✨ SHADOW SYSTEM
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SMALL SHADOW (Subtle):
+  box-shadow: 0 2px 8px rgba(0, 212, 255, 0.1);
+
+MEDIUM SHADOW (Standard):
+  box-shadow: 0 8px 24px rgba(0, 212, 255, 0.15);
+
+LARGE SHADOW (Prominent):
+  box-shadow: 0 16px 48px rgba(0, 212, 255, 0.2);
+
+XL SHADOW (Maximum depth):
+  box-shadow: 0 24px 64px rgba(0, 212, 255, 0.25);
+
+USAGE: Apply on hover or active states to create depth
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⏱️ ANIMATION TIMINGS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FAST (Subtle interactions):
+  150ms cubic-bezier(0.4, 0, 0.2, 1)
+  └─ Use for: hover effects, hover states, quick feedback
+
+NORMAL (Standard interactions):
+  250ms cubic-bezier(0.4, 0, 0.2, 1)
+  └─ Use for: form transitions, modal enters, page changes
+
+SMOOTH (Emphasis animations):
+  350ms cubic-bezier(0.4, 0, 0.2, 1)
+  └─ Use for: full page transitions, major section changes
+
+EXAMPLE USAGE:
+  transition: all var(--transition-normal);  /* 250ms */
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎬 KEYFRAME ANIMATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FADE IN:
+  animation: fadeIn 0.4s ease-out;
+  └─ Smoothly appear
+
+SLIDE IN UP:
+  animation: slideInUp 0.6s ease-out;
+  └─ Appear from bottom with fade
+
+SLIDE IN DOWN:
+  animation: slideInDown 0.3s ease-out;
+  └─ Appear from top with fade
+
+SLIDE IN RIGHT:
+  animation: slideInRight 0.6s ease-out;
+  └─ Appear from right with fade
+
+GLOW (Pulsing):
+  animation: glow 2s ease-in-out infinite;
+  └─ Continuous pulsing glow effect
+
+PULSE (Opacity):
+  animation: pulse 2s ease-in-out infinite;
+  └─ Opacity fade in/out
+
+SHIMMER (Shine effect):
+  animation: shimmer 3s infinite;
+  └─ Moving shine across element
+
+FLOAT (Bouncing):
+  animation: float 6s ease-in-out infinite;
+  └─ Gentle floating motion
+
+ROTATE:
+  animation: rotate 2s linear infinite;
+  └─ Continuous 360° rotation
+
+BOUNCE IN:
+  animation: bounceIn 0.8s ease-out;
+  └─ Bouncy entrance
+
+GRADIENT (Moving):
+  animation: gradient 3s ease infinite;
+  └─ Gradient background shift
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🖱️ HOVER STATE PATTERN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STANDARD BUTTON HOVER:
+  element:hover {
+    background: var(--gradient-primary);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(0, 212, 255, 0.4);
+  }
+
+CARD HOVER:
+  element:hover {
+    border-color: var(--primary);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+  }
+
+INPUT FOCUS:
+  input:focus {
+    outline: none;
+    background: rgba(255, 255, 255, 0.08);
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.2);
+  }
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔧 CSS VARIABLES QUICK COPY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Copy this into :root { } to override defaults:
+
+/* Colors */
+--primary: #00d4ff;
+--primary-dark: #0099cc;
+--primary-light: #33e0ff;
+--secondary: #ff00ff;
+--accent-1: #00ff88;      /* Success */
+--accent-2: #ffaa00;      /* Warning */
+--accent-3: #ff0055;      /* Error */
+
+/* Backgrounds */
+--bg-primary: #0f1419;
+--bg-secondary: #1a1f26;
+--bg-tertiary: #252d36;
+--bg-light: #ffffff;
+--bg-surface: #181e27;
+
+/* Text */
+--text-primary: #ffffff;
+--text-secondary: #a0a8b8;
+--text-tertiary: #6a7280;
+
+/* Gradients */
+--gradient-primary: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
+--gradient-secondary: linear-gradient(135deg, #ff00ff 0%, #00d4ff 100%);
+--gradient-warm: linear-gradient(135deg, #ffaa00 0%, #ff6b00 100%);
+--gradient-cool: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
+
+/* Spacing */
+--space-xs: 4px;
+--space-sm: 8px;
+--space-md: 16px;
+--space-lg: 24px;
+--space-xl: 32px;
+--space-2xl: 48px;
+
+/* Radius */
+--radius-sm: 6px;
+--radius-md: 12px;
+--radius-lg: 16px;
+--radius-xl: 20px;
+
+/* Shadows */
+--shadow-sm: 0 2px 8px rgba(0, 212, 255, 0.1);
+--shadow-md: 0 8px 24px rgba(0, 212, 255, 0.15);
+--shadow-lg: 0 16px 48px rgba(0, 212, 255, 0.2);
+--shadow-xl: 0 24px 64px rgba(0, 212, 255, 0.25);
+
+/* Transitions */
+--transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+--transition-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+--transition-smooth: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📱 RESPONSIVE BREAKPOINTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MOBILE FIRST APPROACH:
+  Base styles:        All devices (mobile)
+  @media (min-width: 768px):   Tablet & up
+  @media (min-width: 1024px):  Desktop & up
+
+BREAKPOINTS IN ORDER:
+  480px  - Small mobile
+  768px  - Tablet
+  1024px - Desktop
+
+MOBILE STYLES (0px - 767px):
+  • Single column layouts
+  • Stack elements vertically
+  • Hide secondary info
+  • Larger touch targets
+  • Simplified navigation
+
+TABLET STYLES (768px - 1023px):
+  • 2-column layouts
+  • Reduced font sizes
+  • Hide some features
+  • Optimized spacing
+
+DESKTOP STYLES (1024px+):
+  • Multi-column layouts
+  • Full features visible
+  • All animations active
+  • Optimal spacing
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 COMMON PATTERNS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GLASSMORPHISM CARD:
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+
+GRADIENT TEXT (Chrome/Safari):
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent-1) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+
+GRADIENT BUTTON:
+  background: var(--gradient-primary);
+  border: none;
+  border-radius: var(--radius-md);
+  color: var(--bg-primary);
+  font-weight: 700;
+  cursor: pointer;
+
+ANIMATED BORDER:
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  transition: border-color var(--transition-fast);
+  
+  &:hover {
+    border-color: var(--primary);
+  }
+
+ANIMATED UNDERLINE:
+  position: relative;
+  
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: var(--primary);
+    transition: width var(--transition-normal);
+  }
+  
+  &:hover::after {
+    width: 100%;
+  }
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎓 DESIGN TIPS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. ALWAYS USE CSS VARIABLES
+   ✓ Consistency across the app
+   ✓ Easy to maintain
+   ✓ Theme switching becomes simple
+
+2. FOLLOW THE SPACING SCALE
+   ✓ Don't use arbitrary margins/padding
+   ✓ Maintains visual rhythm
+   ✓ Creates hierarchy
+
+3. KEEP ANIMATIONS SUBTLE
+   ✓ 150-350ms duration range
+   ✓ Don't animate everything
+   ✓ Focus on high-impact interactions
+
+4. USE SEMANTIC COLOR MEANING
+   ✓ Green/Lime = Success/Active
+   ✓ Orange = Warning/Attention
+   ✓ Pink/Red = Error/Danger
+   ✓ Cyan = Primary/Interactive
+
+5. MAINTAIN CONTRAST
+   ✓ Text must be readable on backgrounds
+   ✓ Use light text on dark backgrounds
+   ✓ Consider colorblind accessibility
+
+6. TEST ON REAL DEVICES
+   ✓ Don't just use browser DevTools
+   ✓ Check on actual phones/tablets
+   ✓ Test animations on slower devices
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Quick Reference Complete! 🎨
+
+Use this guide whenever you need to:
+  • Add new components
+  • Create custom animations
+  • Customize colors
+  • Maintain design consistency
+  • Build responsive layouts
+  • Apply hover effects
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

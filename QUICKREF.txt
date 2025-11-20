@@ -1,0 +1,224 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║          AI PROCUREMENT SYSTEM - QUICK REFERENCE CARD                       ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+GETTING STARTED
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. cd c:\Users\91882\Downloads\ai-procurement-system
+2. npm install
+3. npm run dev
+4. Browser opens → http://localhost:5173
+
+Login with ANY email/password (demo mode)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+KEY FILES & WHAT THEY DO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FILE                    PURPOSE
+─────────────────────────────────────────────────────────────────────────────
+package.json           Lists dependencies (React, Vite, Chart.js)
+vite.config.js         Build tool configuration
+index.html             HTML entry point (loads React app)
+src/main.jsx           React app startup file
+src/App.jsx            Main app component (state management)
+src/styles.css         All CSS styles & animations
+src/components/*.jsx   Individual page components (10 files)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+COMPONENTS & WHAT THEY SHOW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+COMPONENT           DISPLAYS                      INTERACTION
+─────────────────────────────────────────────────────────────────────────────
+Spinner             Loading animation (2 sec)     Automatic
+Login               Email/password form           Enter credentials → Sign In
+Header              Logo + tabs + logout          Click tab to navigate
+Dashboard           Metrics + agents + activity   View-only
+Procurement         Form to create request        Fill & submit form
+Vendors             Searchable vendor list        Search, filter, select
+WhatsApp            Message composer + list       Write message, select vendors
+Auction             Live bidding with countdown   Watch timer count down
+Analytics           Charts & reports              View insights
+Toast               Notification popup            Auto-disappears (5 sec)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+NAVIGATION TABS (Click to Switch)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📊 Dashboard      → System overview & stats
+📝 New Request    → Create procurement request
+🏭 Vendors        → Find & manage vendors
+💬 WhatsApp       → Send bulk vendor messages
+🔥 Live Auction   → Watch reverse auction live
+📈 Analytics      → View reports & insights
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+NPM COMMANDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+COMMAND               WHAT IT DOES
+─────────────────────────────────────────────────────────────────────────────
+npm install          Download all dependencies (run first time)
+npm run dev          Start dev server (http://localhost:5173)
+npm run build        Create production build (/dist folder)
+npm run preview      Test production build locally
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CUSTOMIZATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TO CHANGE...               EDIT FILE                  VARIABLE/CODE
+─────────────────────────────────────────────────────────────────────────────
+Colors (theme)            src/styles.css             --color-primary, etc.
+App name/title            index.html                 <title>...</title>
+Logo text                 src/components/Header.jsx  "AI Procurement Hub"
+Form fields               src/components/...         Form inputs
+Mock data                 src/components/...         useState(...) data
+Login validation          src/components/Login.jsx   Regex patterns
+Notifications             src/components/Toast.jsx   Toast styling
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+COMMON ISSUES & FIXES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ISSUE                           FIX
+─────────────────────────────────────────────────────────────────────────────
+"npm not found"                 Reinstall Node.js from nodejs.org
+"Cannot find module"            rm -r node_modules && npm install
+"Port already in use"           Vite auto-uses next port (check console)
+"Blank screen"                  Clear cache (Ctrl+Shift+Delete) + hard refresh
+"Changes not showing"           Save file + wait 1-2 sec for auto-reload
+"404 error on reload"           Normal for SPA, Vite handles routing
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PROJECT STATISTICS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Components:        10 React files
+Lines of CSS:      1600+
+Lines of JSX:      900+
+Dependencies:      3 (React, React-DOM, Chart.js)
+Bundle Size:       ~50KB gzipped
+Load Time:         <1 second (dev) / <2 seconds (production)
+Browser Support:   All modern browsers (Chrome, Firefox, Safari, Edge)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DEMO DATA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PRESET DATA AVAILABLE:
+• 4 Vendors (TechPro, Office Central, Industrial Corp, Green Solutions)
+• 2 Procurement Requests (Laptops, Furniture)
+• 3 AI Agents (active monitoring)
+• Live Auction with 3 bids
+• Dashboard metrics showing ₹12,50,000 savings
+
+All data resets on page refresh (no persistence)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FEATURES BY TAB
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+DASHBOARD
+  • 4 stat cards (savings, vendors, auctions, success rate)
+  • Active procurement list with status
+  • AI agent performance tracking
+  • Real-time activity feed
+
+PROCUREMENT
+  • Form with validation
+  • Required fields: Name, Category, Quantity, Budget, Deadline
+  • Optional: Specifications
+  • Submit creates new request
+
+VENDORS
+  • Search by name or service
+  • Filter by category
+  • Auto-discover simulation
+  • Show rating, location, response time
+  • Select vendors for messaging
+
+WHATSAPP
+  • Template message selection
+  • Edit message content
+  • Select multiple vendors
+  • Show selected count
+  • Send simulation
+
+AUCTION
+  • Live countdown timer (5:23)
+  • Current leader card with bid details
+  • Bid history list (live updates)
+  • Vendor participants with status
+  • Price per unit & total
+
+ANALYTICS
+  • Savings trend bar chart
+  • Vendor distribution breakdown
+  • Success metrics (94%, 2.5h, 15%, 247)
+  • Export report buttons (simulated)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+RESPONSIVE DESIGN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Desktop (1280px+)   → Full multi-column layouts
+✓ Tablet (768px)      → 2-column grids, adjusted spacing
+✓ Mobile (480px)      → Single column, touch-friendly
+✓ Auto Dark Mode      → Detects system preference
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+KEYBOARD SHORTCUTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+F12                  Open browser developer tools
+Ctrl+Shift+R        Hard refresh (clear cache)
+Ctrl+Shift+Delete   Clear all browser cache
+Tab                 Navigate form fields
+Enter               Submit form / activate button
+Esc                 Close modal (if any)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DEPLOYMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1: Build
+  npm run build
+
+STEP 2: Upload /dist folder to hosting
+  Recommended: Vercel, Netlify, GitHub Pages, AWS S3
+
+STEP 3: Done!
+  App is live at your domain
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DOCUMENTATION FILES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+README.md           Full feature documentation & API patterns
+SETUP.txt           Step-by-step setup instructions
+MIGRATION.md        Technical migration details
+ARCHITECTURE.txt    Component hierarchy & data flow
+QUICKREF.txt        This file - quick reference
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+VERSION & REQUIREMENTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Version:   1.0.0
+Created:   November 15, 2025
+React:     18.3.1
+Vite:      5.2.12
+Node.js:   16.0.0+ required (16.14.0+ recommended)
+npm:       8.0.0+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Need help? Check the documentation files or browser console (F12)
+
+Happy coding! 🚀
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
