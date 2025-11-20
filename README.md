@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Procurement System
 
 A modern React-based web application for intelligent vendor discovery and reverse auctions powered by AI agents.
@@ -285,3 +286,6 @@ For issues or questions, refer to the original project files:
 
 **Version**: 1.0.0  
 **Last Updated**: November 15, 2025
+=======
+# reverse_biddingAI
+>>>>>>> 938ce1e152dd3b172da8ad231fa7d09b1ab23788
